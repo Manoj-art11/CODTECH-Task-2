@@ -67,3 +67,6 @@ Overall, the Real-Time Chat Application successfully fulfills its objective of p
 8. Open the browser and visit:
    http://localhost:5173
 9. Open the same application in another browser window or another device connected to the same server to test real-time messaging.
+
+<img width="1918" height="980" alt="Image" src="https://github.com/user-attachments/assets/a253627e-2a9f-4f7a-9676-b50b771297ac" />
+<img width="1918" height="957" alt="Image" src="https://github.com/user-attachments/assets/edd8c1dc-beea-49be-906a-c0b8a7e717f1" />
